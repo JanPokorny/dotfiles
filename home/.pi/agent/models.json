@@ -259,7 +259,7 @@
         }
       ]
     },
-    "cb-rap": {
+    "curvebender": {
       "baseUrl": "https://litellm.cb.ete.res.ibm.com/v1",
       "api": "openai-completions",
       "apiKey": "!fnox get CURVE_BENDER_API_KEY",
@@ -269,6 +269,7 @@
           "name": "GLM 5.3 (CurveBender)",
           "reasoning": true,
           "contextWindow": 1048576,
+          "maxTokens": 1048576,
           "thinkingLevelMap": {
             "off": "none",
             "xhigh": "xhigh",
@@ -280,6 +281,7 @@
           "name": "DeepSeek 4.1 Flash (CurveBender)",
           "reasoning": true,
           "contextWindow": 1048576,
+          "maxTokens": 1048576,
           "input": [
             "text",
             "image"
@@ -294,6 +296,7 @@
           "name": "Muse Spark (CurveBender)",
           "reasoning": true,
           "contextWindow": 1048576,
+          "maxTokens": 1048576,
           "input": [
             "text",
             "image"
@@ -309,6 +312,7 @@
           "name": "Granite 5.0-230B Preview (CurveBender)",
           "reasoning": true,
           "contextWindow": 524288,
+          "maxTokens": 524288,
           "thinkingLevelMap": {
             "off": null,
             "minimal": "low"
