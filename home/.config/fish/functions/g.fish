@@ -28,7 +28,7 @@ function g
 
     set -l target "$HOME/git/$host/$repo"
     if not test -e "$target"
-        git clone --recurse-submodules "git@$host:$repo.git" "$target"; or return
+        git clone --recurse-submodules "https://$host/$repo.git" "$target"; or return
         if not git -C "$target" symbolic-ref --quiet refs/remotes/origin/HEAD >/dev/null
             for branch in main master
                 if git -C "$target" show-ref --verify --quiet "refs/remotes/origin/$branch"
