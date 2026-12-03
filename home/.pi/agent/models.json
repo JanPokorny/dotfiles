@@ -276,6 +276,34 @@
         }
       ]
     },
+    "ete-qs": {
+      "baseUrl": "https://ete-litellm.ai-models.vpc.res.ibm.com/v1",
+      "api": "openai-responses",
+      "apiKey": "!fnox get ETE_QUANTUM_STRATEGY_API_KEY",
+      "models": [
+        {
+          "id": "azure/gpt-6.2-astra",
+          "name": "GPT-6.2 Astra (QS)",
+          "contextWindow": 922000,
+          "maxTokens": 128000,
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "thinkingLevelMap": {
+            "xhigh": "xhigh",
+            "max": "max"
+          }
+        }
+      ]
+    },
     "curvebender": {
       "baseUrl": "https://litellm.cb.ete.res.ibm.com/v1",
       "api": "openai-completions",
