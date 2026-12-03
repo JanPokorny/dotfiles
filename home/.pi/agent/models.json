@@ -27,8 +27,8 @@
           }
         },
         {
-          "id": "gcp/gemini-4-carbon",
-          "name": "Gemini 4 Carbon (RRA)",
+          "id": "gcp/gemini-4-neon",
+          "name": "Gemini 4 Neon (RRA)",
           "contextWindow": 1048576,
           "maxTokens": 65536,
           "reasoning": true,

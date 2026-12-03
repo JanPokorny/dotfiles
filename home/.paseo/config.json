@@ -75,7 +75,7 @@
         "icon": "brain",
         "color": "blue",
         "provider": "pi",
-        "model": "ete-rra/gcp/gemini-4-carbon",
+        "model": "ete-rra/gcp/gemini-4-neon",
         "thinkingOptionId": "high"
       }
     ],
