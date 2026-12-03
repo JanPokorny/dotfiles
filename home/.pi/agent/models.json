@@ -67,6 +67,23 @@
             "xhigh": "xhigh",
             "max": "max"
           }
+        },
+        {
+          "id": "gcp/gemini-4-carbon",
+          "name": "Gemini 4 Carbon (RRA)",
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "reasoning": true,
+          "input": [
+            "text",
+            "image"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          }
         }
       ]
     },
