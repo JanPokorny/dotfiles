@@ -7,7 +7,7 @@ type = "1password"
 account = "ibm.ent.1password.com"
 
 [secrets]
-ETE_RITS_RESTRICTED_AGENTIC_API_KEY = { provider = "op", value = "op://rsjz2rywqgfp4o3wmwks7qizea/gf5pvk7rveqittwbpwj3sfhccq/credential" }
+ETE_RITS_RESTRICTED_AGENTIC_API_KEY = { provider = "op", value = "op://rsjz2rywqgfp4o3wmwks7qizea/xuqwupptaklus3xycstyuxebee/credential" }
 ETE_AGENTIC_PLATFORM_DEV_API_KEY = { provider = "op", value = "op://rsjz2rywqgfp4o3wmwks7qizea/45e5cbsloq3tgenkfaqear4doi/credential" }
 ETE_QUANTUM_STRATEGY_API_KEY = { provider = "op", value = "op://rsjz2rywqgfp4o3wmwks7qizea/vvqq4bkhqnjb6yls5x23bj3azm/credential" }
 CURVE_BENDER_API_KEY = { provider = "op", value = "op://rsjz2rywqgfp4o3wmwks7qizea/uzmyehjzhl7ri2hd4xx2iyzejq/credential" }

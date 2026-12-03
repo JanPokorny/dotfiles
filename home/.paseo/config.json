@@ -6,7 +6,7 @@
       "injectIntoAgents": true
     },
     "browserTools": {
-      "enabled": true
+      "enabled": false
     },
     "enableTerminalAgentHooks": false,
     "terminalProfiles": [],
@@ -68,6 +68,15 @@
         "provider": "pi",
         "model": "ete-apd/azure/gpt-6.1-sol",
         "thinkingOptionId": "xhigh"
+      },
+      {
+        "id": "agent_profile_mwmgozt1_iafyr2difxh",
+        "name": "Advisor Gemini",
+        "icon": "brain",
+        "color": "blue",
+        "provider": "pi",
+        "model": "ete-rra/gcp/gemini-4-carbon",
+        "thinkingOptionId": "high"
       }
     ],
     "cors": {
