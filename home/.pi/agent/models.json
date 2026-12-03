@@ -317,6 +317,21 @@
             "off": null,
             "minimal": "low"
           }
+        },
+        {
+          "id": "rits/thinkingmachines/Inkling-2-Small",
+          "name": "Inkling 2 Small (CurveBender)",
+          "reasoning": true,
+          "contextWindow": 1048576,
+          "maxTokens": 1048576,
+          "input": [
+            "text",
+            "image"
+          ],
+          "thinkingLevelMap": {
+            "off": null,
+            "max": "max"
+          }
         }
       ]
     }
