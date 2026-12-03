@@ -27,67 +27,8 @@
           }
         },
         {
-          "id": "azure/gpt-6-luna",
-          "name": "GPT-6 Luna (RRA)",
-          "contextWindow": 922000,
-          "maxTokens": 128000,
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "thinkingLevelMap": {
-            "xhigh": "xhigh",
-            "max": "max"
-          }
-        },
-        {
-          "id": "azure/gpt-6-astra",
-          "name": "GPT-6 Astra (RRA)",
-          "contextWindow": 1000000,
-          "maxTokens": 100000,
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "thinkingLevelMap": {
-            "xhigh": "xhigh",
-            "max": "max"
-          }
-        },
-        {
           "id": "gcp/gemini-4-carbon",
           "name": "Gemini 4 Carbon (RRA)",
-          "contextWindow": 1048576,
-          "maxTokens": 65536,
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          }
-        },
-        {
-          "id": "gcp/gemini-4-argon",
-          "name": "Gemini 4 Argon (RRA)",
           "contextWindow": 1048576,
           "maxTokens": 65536,
           "reasoning": true,
@@ -182,27 +123,6 @@
         {
           "id": "azure/gpt-6.1-sol",
           "name": "GPT-6.1 Sol (APD)",
-          "contextWindow": 922000,
-          "maxTokens": 128000,
-          "reasoning": true,
-          "input": [
-            "text",
-            "image"
-          ],
-          "cost": {
-            "input": 0,
-            "output": 0,
-            "cacheRead": 0,
-            "cacheWrite": 0
-          },
-          "thinkingLevelMap": {
-            "xhigh": "xhigh",
-            "max": "max"
-          }
-        },
-        {
-          "id": "azure/gpt-6-luna",
-          "name": "GPT-6 Luna (APD)",
           "contextWindow": 922000,
           "maxTokens": 128000,
           "reasoning": true,
